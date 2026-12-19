@@ -1,0 +1,5 @@
+polder_band,map_band,rts,flooded_rate
+inside a pumped polder,map: exposed,6783,0.03774141235441545
+inside a pumped polder,map: not exposed,12792,0.009380863039399626
+outside,map: exposed,244,0.36065573770491804
+outside,map: not exposed,8267,0.06036046933591387

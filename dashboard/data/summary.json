@@ -1,0 +1,55 @@
+{
+ "universe": {
+  "residential_buildings": 1471807,
+  "analysed": 1446916,
+  "value_proxy_rp_tn": 2754.0323581651187,
+  "depth_threshold_m": 0.1
+ },
+ "loan_book": {
+  "n_loans": 200000,
+  "seed": 20261218,
+  "universe_houses": 1423345,
+  "ead_rp_tn": 241.9226859978393,
+  "value_rp_tn": 361.9172081394735,
+  "median_loan_rp_mn": 1048.240533595704,
+  "median_value_rp_mn": 1451.9033661259,
+  "ltv_now_mean_ead_weighted": 0.680278688716261,
+  "pd_target_dki_consumption_npl": 0.026232976487569667,
+  "pd_alpha": -3.586350845199144,
+  "pd_mean_ead_weighted": 0.026232976487569677,
+  "el_base_rp_bn": 637.5925473398125,
+  "price_index_now": "2025Q3"
+ },
+ "overlap": {
+  "both": 3130,
+  "modelled_only": 40545,
+  "observed_only": 5897,
+  "neither": 150428,
+  "jaccard": 0.06314048253046074
+ },
+ "aal": {
+  "modelled_rp_bn": 1522.9974142859514,
+  "observed_rp_bn": 658.325100716198,
+  "calibrated_rp_bn": 957.201524207896,
+  "events_given_flooded": 2.964497041420118,
+  "median_reported_depth_m": 0.5,
+  "calibrated_bp_of_value": 26.448079911110923,
+  "corr_kelurahan_modelled_calibrated": 0.08612143104193663,
+  "corr_kelurahan_observed_calibrated": 0.699247946059621,
+  "modelled_bp_of_value": 42.08137607259138,
+  "observed_bp_of_value": 18.189936424976416,
+  "corr_kelurahan": 0.10897960595668148,
+  "bpbd_years": 3.7481177275838466
+ },
+ "land_stigma": 0.049622889115791456,
+ "pricing_placebo": {
+  "real_within_slope": -0.09041803639095283,
+  "perm_mean": 0.00025831910686847974,
+  "perm_sd": 0.010734234722384443,
+  "perm_p_one_sided": 0.0,
+  "n": 500
+ },
+ "pricing_n_rt": 28083,
+ "model_n_rt": 28086,
+ "model_flooded": 963
+}

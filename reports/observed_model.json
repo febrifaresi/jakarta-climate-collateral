@@ -1,0 +1,147 @@
+{
+ "n_rt": 28086,
+ "flooded": 963,
+ "cv": "GroupKFold(5) by kecamatan",
+ "results": [
+  {
+   "features": "map",
+   "model": "logit",
+   "auc": 0.5387460317405623,
+   "avg_precision": 0.044618227224401834,
+   "captured_by_top_decile": 0.2284527518172378,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "map",
+   "model": "boosting",
+   "auc": 0.5873748523561887,
+   "avg_precision": 0.05961111972866429,
+   "captured_by_top_decile": 0.3177570093457944,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "terrain",
+   "model": "logit",
+   "auc": 0.510396027113742,
+   "avg_precision": 0.03681307929129027,
+   "captured_by_top_decile": 0.09865005192107996,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "terrain",
+   "model": "boosting",
+   "auc": 0.7456829966053266,
+   "avg_precision": 0.10558247726435295,
+   "captured_by_top_decile": 0.3073727933541018,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "water",
+   "model": "logit",
+   "auc": 0.7793253601942368,
+   "avg_precision": 0.16022964634383674,
+   "captured_by_top_decile": 0.4932502596053998,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "water",
+   "model": "boosting",
+   "auc": 0.837617133500787,
+   "avg_precision": 0.16549400913796256,
+   "captured_by_top_decile": 0.4932502596053998,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "all",
+   "model": "logit",
+   "auc": 0.7799985367225779,
+   "avg_precision": 0.12219919944253263,
+   "captured_by_top_decile": 0.43613707165109034,
+   "base_rate": 0.03428754539628284
+  },
+  {
+   "features": "all",
+   "model": "boosting",
+   "auc": 0.8674468783778707,
+   "avg_precision": 0.1856645671385269,
+   "captured_by_top_decile": 0.5597092419522326,
+   "base_rate": 0.03428754539628284
+  }
+ ],
+ "by_river_distance": [
+  {
+   "river_band": "<100 m",
+   "rts": 4833,
+   "flooded_rate": 0.09290295882474653
+  },
+  {
+   "river_band": "100-250 m",
+   "rts": 7676,
+   "flooded_rate": 0.03647733194372069
+  },
+  {
+   "river_band": "250-500 m",
+   "rts": 7864,
+   "flooded_rate": 0.01742115971515768
+  },
+  {
+   "river_band": "0.5-1 km",
+   "rts": 6081,
+   "flooded_rate": 0.01315573096530176
+  },
+  {
+   "river_band": "1-2 km",
+   "rts": 1555,
+   "flooded_rate": 0.0077170418006430866
+  },
+  {
+   "river_band": ">2 km",
+   "rts": 77,
+   "flooded_rate": 0.06493506493506493
+  }
+ ],
+ "polder_x_map": [
+  {
+   "polder_band": "inside a pumped polder",
+   "map_band": "map: exposed",
+   "rts": 6783,
+   "flooded_rate": 0.03774141235441545
+  },
+  {
+   "polder_band": "inside a pumped polder",
+   "map_band": "map: not exposed",
+   "rts": 12792,
+   "flooded_rate": 0.009380863039399626
+  },
+  {
+   "polder_band": "outside",
+   "map_band": "map: exposed",
+   "rts": 244,
+   "flooded_rate": 0.36065573770491804
+  },
+  {
+   "polder_band": "outside",
+   "map_band": "map: not exposed",
+   "rts": 8267,
+   "flooded_rate": 0.06036046933591387
+  }
+ ],
+ "logit_standardised_coefs": {
+  "height_hightide_mean": -2.055576621749999,
+  "share_in_polder_adequate": -1.4041096092806995,
+  "share_in_polder": -0.8521963613343095,
+  "log_dist_river": -0.7055131395328944,
+  "polder_pump_m3s_km2": -0.5736492816609003,
+  "share_fluvial_q25": -0.3721709487141988,
+  "log_dist_pump": -0.21801271151579293,
+  "log_density": -0.0598111395068416,
+  "fluvial_q25_depth_mean": -0.05576228007428295,
+  "log_dist_canal": -0.01617769713665723,
+  "share_coastal_nodike": 0.07804298500679745,
+  "share_fluvial_q25_2007": 0.22498291625477193,
+  "share_fluvial_q5": 0.3087414094744544,
+  "sink_cm_yr_mean": 0.39226309740137477,
+  "share_fluvial_q50": 0.5471989366967418,
+  "height_msl_mean": 2.164242228416467
+ }
+}

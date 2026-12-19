@@ -1,0 +1,71 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-18T14:19:42Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Two maps of Jakarta's flood risk",
+ "cover": "cover",
+ "order": [
+  "cover",
+  "answer",
+  "context",
+  "data",
+  "two_maps",
+  "overlap",
+  "why",
+  "model",
+  "priced",
+  "book",
+  "stress",
+  "where",
+  "implications",
+  "caveats",
+  "links",
+  "appendix"
+ ],
+ "sections": {
+  "s1": {
+   "description": "The question, the answer and why it matters",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "Data and pipeline",
+   "start": "data"
+  },
+  "s3": {
+   "description": "Two maps that disagree, and why",
+   "start": "two_maps"
+  },
+  "s4": {
+   "description": "Is flood risk in land values",
+   "start": "priced"
+  },
+  "s5": {
+   "description": "Stress test on a synthetic mortgage book",
+   "start": "book"
+  },
+  "s6": {
+   "description": "What it means, limits and links",
+   "start": "implications"
+  }
+ },
+ "faces": {
+  "source-serif-4": {
+   "family": "Source Serif 4",
+   "href": "https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400..700&display=swap"
+  },
+  "ibm-plex-sans": {
+   "family": "IBM Plex Sans",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

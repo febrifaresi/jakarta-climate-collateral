@@ -1,0 +1,12 @@
+<section id="model" class="light">
+<p class="eyebrow">Finding 2 · tested out of sample</p>
+<h2>Simple geography predicts reported floods; the map barely does</h2>
+<div class="bars-w wide"><div class="brow"><p class="bname">Official hazard map (SINARJI)</p><div class="bline"><div class="bar" style="width:194px;background:#2E5FA3"></div><p class="bval"><b>0.59</b></p></div></div><div class="brow"><p class="bname">Terrain and subsidence</p><div class="bline"><div class="bar" style="width:546px;background:#B5B0A6"></div><p class="bval"><b>0.75</b></p></div></div><div class="brow"><p class="bname">Rivers, polders and pumps</p><div class="bline"><div class="bar" style="width:750px;background:#0F8A6E"></div><p class="bval"><b>0.84</b></p></div></div><div class="brow"><p class="bname">All together</p><div class="bline"><div class="bar" style="width:817px;background:#14232E"></div><p class="bval"><b>0.87</b></p></div></div></div>
+<p class="small" style="margin-top:12px">Bars start at 0.5, a coin flip. AUC of gradient boosting, 5-fold cross-validation with whole kecamatan held out, 28,086 RTs.</p>
+<div class="row3" style="margin-top:64px">
+<div><p class="num-m">56%</p><p class="small">of RTs that reported a flood fall in the model’s riskiest tenth of RTs</p></div>
+<div><p class="num-m">9.3%</p><p class="small">of RTs within 100 m of a river reported a flood; beyond 500 m, under 2%</p></div>
+<div><p class="num-m">65</p><p class="small">pumped polders cover most of the north: the reason its lowlands stay dry</p></div>
+</div>
+<aside>Holding out whole districts matters: neighbouring RTs flood together, so random folds would flatter every model. Even so, distance to rivers and polder membership separate flooded from dry RTs far better than the official grid.</aside>
+</section>

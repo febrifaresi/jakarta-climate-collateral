@@ -1,0 +1,23 @@
+<section id="data" class="light">
+<p class="eyebrow">Data and pipeline</p>
+<h2>Seven public sources on one grid of 1.77 million buildings</h2>
+<div class="two-w">
+<table class="tbl">
+<tr><th>Data</th><th>Source</th><th>Period</th></tr>
+<tr><td>Flood depth, coastal flood, subsidence, terrain</td><td>SINARJI (Dinas SDA)</td><td>2007–2025 grids</td></tr>
+<tr><td>Flood reports by RT, with depth and cause</td><td>BPBD via Jakarta Satu</td><td>2021–2024</td></tr>
+<tr><td>Buildings, use, land-value zone</td><td>Jakarta Satu</td><td>current</td></tr>
+<tr><td>Rivers, canals, 65 polders, 202 pumps</td><td>Jakarta Satu (DSDA)</td><td>current</td></tr>
+<tr><td>RT to kota boundaries</td><td>Jakarta Satu</td><td>current</td></tr>
+<tr><td>House price index</td><td>Bank Indonesia SHPR</td><td>2018–2025</td></tr>
+<tr><td>Credit and NPL by province</td><td>OJK SPI</td><td>to Jun 2025</td></tr>
+</table>
+<div class="side">
+<h3>Raw → bronze → silver → gold</h3>
+<p class="body">Every grid sampled at every house; each house placed in its RT. 17 tests; a rebuild from raw reproduces every result byte for byte.</p>
+<h3>Fixed on the way</h3>
+<p class="body">147 RTs split into pieces, 264 duplicate reports, an OJK sheet with shifted year labels, two identical grids.</p>
+</div>
+</div>
+<aside>All open data. The building layer came down in 885 pages; seven failed on a missing centroid and were fetched again, so every one of the 1,768,657 ids is present once.</aside>
+</section>

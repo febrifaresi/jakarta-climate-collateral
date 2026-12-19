@@ -1,0 +1,282 @@
+{
+ "universe": {
+  "residential_buildings": 1471807,
+  "analysed": 1446916,
+  "value_proxy_rp_tn": 2754.0323581651187,
+  "depth_threshold_m": 0.1
+ },
+ "exposure": [
+  {
+   "measure": "exp_fluvial_q5",
+   "label": "River/rain flood, 5-year (2025 map)",
+   "buildings": 279776,
+   "share_buildings": 0.19336022270815997,
+   "value_rp_tn": 439.8394058386644,
+   "share_value": 0.15970742120535888
+  },
+  {
+   "measure": "exp_fluvial_q25",
+   "label": "River/rain flood, 25-year (2025 map)",
+   "buildings": 314734,
+   "share_buildings": 0.2175205747949432,
+   "value_rp_tn": 502.89919481752486,
+   "share_value": 0.18260467903600916
+  },
+  {
+   "measure": "exp_fluvial_q50",
+   "label": "River/rain flood, 50-year (2025 map)",
+   "buildings": 326053,
+   "share_buildings": 0.2253434200741439,
+   "value_rp_tn": 523.7679765637478,
+   "share_value": 0.19018221591002277
+  },
+  {
+   "measure": "exp_fluvial_q25_2007",
+   "label": "River/rain flood, 25-year (2007 map)",
+   "buildings": 127720,
+   "share_buildings": 0.0882705008445549,
+   "value_rp_tn": 183.7666907734872,
+   "share_value": 0.06672640945145693
+  },
+  {
+   "measure": "exp_coastal_dike",
+   "label": "Coastal (rob) flood, with dike (2025)",
+   "buildings": 6589,
+   "share_buildings": 0.0045538234424113075,
+   "value_rp_tn": 16.054075475995862,
+   "share_value": 0.0058292980575914265
+  },
+  {
+   "measure": "exp_coastal_nodike",
+   "label": "Coastal (rob) flood, if the dike fails (2025)",
+   "buildings": 28487,
+   "share_buildings": 0.019688081409010613,
+   "value_rp_tn": 71.59751860975841,
+   "share_value": 0.025997341097858576
+  },
+  {
+   "measure": "below_high_tide",
+   "label": "Ground below high tide (2025)",
+   "buildings": 141389,
+   "share_buildings": 0.09771749016528948,
+   "value_rp_tn": 243.31411023600236,
+   "share_value": 0.08834831207216137
+  }
+ ],
+ "exposure_by_kota": [
+  {
+   "kota": "Jakarta Barat",
+   "exp_fluvial_q5": 0.3527,
+   "exp_fluvial_q25": 0.4007,
+   "exp_fluvial_q50": 0.4129,
+   "exp_fluvial_q25_2007": 0.1515,
+   "exp_coastal_dike": 0.0,
+   "exp_coastal_nodike": 0.0045,
+   "below_high_tide": 0.1403
+  },
+  {
+   "kota": "Jakarta Pusat",
+   "exp_fluvial_q5": 0.1697,
+   "exp_fluvial_q25": 0.2107,
+   "exp_fluvial_q50": 0.2245,
+   "exp_fluvial_q25_2007": 0.0535,
+   "exp_coastal_dike": 0.0,
+   "exp_coastal_nodike": 0.0,
+   "below_high_tide": 0.0742
+  },
+  {
+   "kota": "Jakarta Selatan",
+   "exp_fluvial_q5": 0.0117,
+   "exp_fluvial_q25": 0.0183,
+   "exp_fluvial_q50": 0.0208,
+   "exp_fluvial_q25_2007": 0.015,
+   "exp_coastal_dike": 0.0,
+   "exp_coastal_nodike": 0.0,
+   "below_high_tide": 0.0
+  },
+  {
+   "kota": "Jakarta Timur",
+   "exp_fluvial_q5": 0.0202,
+   "exp_fluvial_q25": 0.0327,
+   "exp_fluvial_q50": 0.0389,
+   "exp_fluvial_q25_2007": 0.022,
+   "exp_coastal_dike": 0.0,
+   "exp_coastal_nodike": 0.0,
+   "below_high_tide": 0.0004
+  },
+  {
+   "kota": "Jakarta Utara",
+   "exp_fluvial_q5": 0.5159,
+   "exp_fluvial_q25": 0.5438,
+   "exp_fluvial_q50": 0.553,
+   "exp_fluvial_q25_2007": 0.2245,
+   "exp_coastal_dike": 0.0256,
+   "exp_coastal_nodike": 0.1049,
+   "below_high_tide": 0.3379
+  }
+ ],
+ "top_observed": [
+  {
+   "kelurahan": "Kampung Melayu",
+   "kota": "Jakarta Timur",
+   "rt_flooded": 50,
+   "n_rt": 106,
+   "bpbd_flood_days_max": 66,
+   "share_fluvial_q25": 0.7046249514185775
+  },
+  {
+   "kelurahan": "Pela Mampang",
+   "kota": "Jakarta Selatan",
+   "rt_flooded": 46,
+   "n_rt": 158,
+   "bpbd_flood_days_max": 5,
+   "share_fluvial_q25": 0.011455108359133126
+  },
+  {
+   "kelurahan": "Kamal",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 43,
+   "n_rt": 102,
+   "bpbd_flood_days_max": 12,
+   "share_fluvial_q25": 0.37540360873694206
+  },
+  {
+   "kelurahan": "Petogogan",
+   "kota": "Jakarta Selatan",
+   "rt_flooded": 39,
+   "n_rt": 76,
+   "bpbd_flood_days_max": 10,
+   "share_fluvial_q25": 0.2273105745212323
+  },
+  {
+   "kelurahan": "Tegal Alur",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 37,
+   "n_rt": 158,
+   "bpbd_flood_days_max": 13,
+   "share_fluvial_q25": 0.82731679085582
+  },
+  {
+   "kelurahan": "Kramat Pela",
+   "kota": "Jakarta Selatan",
+   "rt_flooded": 33,
+   "n_rt": 82,
+   "bpbd_flood_days_max": 2,
+   "share_fluvial_q25": 0.0
+  },
+  {
+   "kelurahan": "Cawang",
+   "kota": "Jakarta Timur",
+   "rt_flooded": 28,
+   "n_rt": 117,
+   "bpbd_flood_days_max": 61,
+   "share_fluvial_q25": 0.14537444933920704
+  },
+  {
+   "kelurahan": "Cipinang Melayu",
+   "kota": "Jakarta Timur",
+   "rt_flooded": 27,
+   "n_rt": 137,
+   "bpbd_flood_days_max": 11,
+   "share_fluvial_q25": 0.1795974539824531
+  },
+  {
+   "kelurahan": "Kapuk",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 27,
+   "n_rt": 219,
+   "bpbd_flood_days_max": 5,
+   "share_fluvial_q25": 0.9530121673756059
+  },
+  {
+   "kelurahan": "Bidara Cina",
+   "kota": "Jakarta Timur",
+   "rt_flooded": 24,
+   "n_rt": 188,
+   "bpbd_flood_days_max": 34,
+   "share_fluvial_q25": 0.20861678004535147
+  }
+ ],
+ "top_mapped": [
+  {
+   "kelurahan": "Tambora",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 0,
+   "n_rt": 59,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Pekojan",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 0,
+   "n_rt": 142,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Duri Utara",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 0,
+   "n_rt": 93,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Mangga Besar",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 1,
+   "n_rt": 52,
+   "bpbd_flood_days_max": 1,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Pinangsia",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 0,
+   "n_rt": 57,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Tangki",
+   "kota": "Jakarta Barat",
+   "rt_flooded": 0,
+   "n_rt": 81,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Kebon Bawang",
+   "kota": "Jakarta Utara",
+   "rt_flooded": 2,
+   "n_rt": 195,
+   "bpbd_flood_days_max": 1,
+   "share_fluvial_q25": 1.0
+  },
+  {
+   "kelurahan": "Pademangan Barat",
+   "kota": "Jakarta Utara",
+   "rt_flooded": 0,
+   "n_rt": 215,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 0.9998853079481592
+  },
+  {
+   "kelurahan": "Penjaringan",
+   "kota": "Jakarta Utara",
+   "rt_flooded": 12,
+   "n_rt": 252,
+   "bpbd_flood_days_max": 2,
+   "share_fluvial_q25": 0.9996336996336996
+  },
+  {
+   "kelurahan": "Gunung Sahari Utara",
+   "kota": "Jakarta Pusat",
+   "rt_flooded": 0,
+   "n_rt": 99,
+   "bpbd_flood_days_max": 0,
+   "share_fluvial_q25": 0.9989792446410344
+  }
+ ]
+}
