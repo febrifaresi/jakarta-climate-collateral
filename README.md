@@ -6,6 +6,8 @@ Jakarta has two maps of flood risk: the official hazard model (SINARJI, Dinas Su
 people actually reported to BPBD. This project puts both on 1.45 million houses, explains why they disagree,
 tests which one land values follow, and runs a 200,000-loan synthetic mortgage (KPR) book through both.
 
+**[Live dashboard](https://jakarta-climate-collateral.streamlit.app/)** · **[Slide deck (PDF)](deck/Two%20maps%20of%20Jakarta%27s%20flood%20risk.pdf)** · **[Notebooks](notebooks)**
+
 ![Two maps](reports/figures/fig01_two_maps.png)
 
 ## Findings
@@ -44,8 +46,8 @@ A practical approach is to blend the official map with the reported-flood record
 
 | | |
 |---|---|
-| Dashboard | *(Streamlit link — add after deploying)* |
-| Deck | `deck/` *(PDF — add after exporting)* |
+| Dashboard | [jakarta-climate-collateral.streamlit.app](https://jakarta-climate-collateral.streamlit.app/) — two maps, why they differ, pricing, stress test, every RT on a map |
+| Deck | [Two maps of Jakarta's flood risk (PDF, 16 slides)](deck/Two%20maps%20of%20Jakarta%27s%20flood%20risk.pdf) |
 | Notebooks | [`notebooks/`](notebooks) — 01 data and exposure · 02 two maps and why · 03 pricing and stress test |
 | Method | [`docs/model_card.md`](docs/model_card.md) · [`docs/data_sources.md`](docs/data_sources.md) |
 
@@ -74,7 +76,7 @@ python run_all.py          # about 2 minutes: bronze → silver → gold → tes
 streamlit run dashboard/app.py
 ```
 
-The raw files (about 100 MB) are not in git. Rebuilding from them reproduces every result file in `reports/*.json` byte for byte.
+The large raw files (about 100 MB in all) are not in git. Rebuilding from them reproduces every result file in `reports/*.json` byte for byte.
 
 ## Structure
 
