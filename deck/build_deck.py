@@ -318,8 +318,8 @@ slides["links"] = """<section id="links" class="dark">
 <p class="eyebrow light">Explore it</p>
 <h2 class="ondark">Dashboard, code and notebooks</h2>
 <div class="row3 dark-cards">
-<div class="card-d"><h3 class="ondark">Live dashboard</h3><p class="small ondark2">[dashboard link]</p><p class="small ondark2">Two maps, why they differ, pricing, stress test, and every RT on a map.</p></div>
-<div class="card-d"><h3 class="ondark">Code</h3><p class="small ondark2">[GitHub link]</p><p class="small ondark2">One command rebuilds everything from the raw files; 17 tests.</p></div>
+<div class="card-d"><h3 class="ondark">Live dashboard</h3><p class="small ondark2"><a class="lk" href="https://jakarta-climate-collateral.streamlit.app/">jakarta-climate-collateral<br>.streamlit.app</a></p><p class="small ondark2">Two maps, why they differ, pricing, stress test, and every RT on a map.</p></div>
+<div class="card-d"><h3 class="ondark">Code</h3><p class="small ondark2"><a class="lk" href="https://github.com/febrifaresi/jakarta-climate-collateral">github.com/febrifaresi/<br>jakarta-climate-collateral</a></p><p class="small ondark2">One command rebuilds everything from the raw files; 17 tests.</p></div>
 <div class="card-d"><h3 class="ondark">Notebooks</h3><p class="small ondark2">01 data and exposure · 02 two maps and why · 03 pricing and stress test</p></div>
 </div>
 <aside>Everything is public data except the simulated loans.</aside>
@@ -407,6 +407,7 @@ h3 {{ font-family:'IBM Plex Sans', Arial, sans-serif; font-size:28px; font-weigh
 .bar.t {{ height:24px; }}
 .bval.sm {{ font-size:24px; color:{SOFT}; }}
 a {{ color:{MODEL}; }}
+.lk {{ color:#8FB3E3; font-weight:600; }}
 """
 
 FONTS = {"source-serif-4": {"family": "Source Serif 4",
